@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+metastore_db/
+derby.log
+outputs/spark_warehouse/
+# GitHub rejects files over 100 MB (creditcard.csv is ~144 MiB)
+data/creditcard.csv

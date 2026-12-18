@@ -1,0 +1,34 @@
+{
+  "dataset": "creditcard.csv",
+  "total_rows": 284807,
+  "total_frauds": 492,
+  "oot_test_rows": 56962,
+  "oot_test_frauds": 75,
+  "optimal_binary_threshold": 0.4,
+  "optimal_three_tier_thresholds": {
+    "t_stepup": 0.4011764705882353,
+    "t_decline": 0.44999999999999996
+  },
+  "top_5_shap_features": [
+    {
+      "feature": "V4",
+      "mean_abs_shap": 1.2465437650680542
+    },
+    {
+      "feature": "v_fraud_composite",
+      "mean_abs_shap": 0.9680612087249756
+    },
+    {
+      "feature": "V14",
+      "mean_abs_shap": 0.8677354454994202
+    },
+    {
+      "feature": "v_l2_norm",
+      "mean_abs_shap": 0.7700141072273254
+    },
+    {
+      "feature": "V12",
+      "mean_abs_shap": 0.7421759963035583
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+amount_tier,tx_count,fraud_count,fraud_rate_pct,fraud_exposure_eur,avg_amount_eur
+1_Micro (<=10),100264,249.0,0.2483,458.9,3.89
+2_Small (10-100),128035,113.0,0.0883,6560.36,39.73
+3_Medium (100-500),47366,95.0,0.2006,21913.81,212.6
+4_High (>500),9142,35.0,0.3828,31194.9,1051.81
